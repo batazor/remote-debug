@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.16
 
-FROM node:19.4-alpine as builder
+FROM node:26.15-alpine as builder
 
 ENV NODE_ENV $ENV
 # WARNING: if container limit < MAX_OLD_SPACE_SIZE => Killed
